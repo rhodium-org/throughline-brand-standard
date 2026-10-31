@@ -1,0 +1,12 @@
+uid: RULE-0013
+type: rule
+status: proposed
+title: A typeface is used for headings or body
+text: Use is head or body; a brand with no body typeface is set in the renderer's
+  own sans-serif.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

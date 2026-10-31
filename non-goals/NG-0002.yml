@@ -1,0 +1,10 @@
+uid: NG-0002
+type: non_goal
+status: proposed
+title: The standard does not decide what a look should be
+text: Which colours, typefaces and marks a brand uses is its owner's decision, recorded
+  in their graph with its sources; the standard only says how it is written down
+  and what a renderer may rely on.
+normative: false
+attrs:
+  origin: ai

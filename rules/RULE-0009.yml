@@ -1,0 +1,12 @@
+uid: RULE-0009
+type: rule
+status: proposed
+title: A colour's role is one a renderer recognises
+text: Role is one of the listed values; a renderer may ignore a role it does not
+  use but may not invent one.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

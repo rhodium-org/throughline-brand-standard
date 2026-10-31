@@ -1,0 +1,13 @@
+uid: RULE-0005
+type: rule
+status: proposed
+title: A value says where it came from
+text: A colour, typeface or asset taken from someone's published identity derives
+  from a source item (its address, publisher and when it was checked), so a reviewer
+  can see it was not invented.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

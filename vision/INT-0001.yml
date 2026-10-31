@@ -1,0 +1,11 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: A brand lives in its owner's repository and is worn wherever its owner works
+text: Whoever owns a look (an organisation, a team or one person) can keep it as
+  a throughline graph in their own repository, change it by the same review and signature
+  as any requirement, and have every page and deck rendered for them wear it, without
+  the renderer holding a copy of it or anyone hand-editing a renderer's files.
+normative: false
+attrs:
+  origin: ai

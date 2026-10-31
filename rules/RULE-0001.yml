@@ -1,0 +1,12 @@
+uid: RULE-0001
+type: rule
+status: proposed
+title: A brand graph holds one brand item
+text: 'A conforming graph holds exactly one brand item: its slug, label and whether
+  it carries a logo or is plain. Every colour, typeface and asset derives from it.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

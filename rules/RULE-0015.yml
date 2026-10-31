@@ -1,0 +1,13 @@
+uid: RULE-0015
+type: rule
+status: proposed
+title: A typeface's licence says whether the renderer may hold it
+text: Licence is ofl, apache, system (shipped with the systems the renderer runs
+  on) or licensed (the brand's owner holds a licence; the renderer uses it only if
+  it holds one too).
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

@@ -1,0 +1,13 @@
+uid: RULE-0017
+type: rule
+status: proposed
+title: An asset's path is a PNG or JPEG within the brand's repository
+text: Path is relative to the brand graph's folder, stays inside the repository,
+  and names a PNG (a logo) or a JPEG or PNG (a cover) of at most 2 MB. A renderer
+  refuses SVG and anything else, since it would include it as given.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

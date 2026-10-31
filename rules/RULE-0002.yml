@@ -1,0 +1,15 @@
+uid: RULE-0002
+type: rule
+status: proposed
+title: A colour is one value for one role in one theme
+text: A colour item gives one value for one role (accent, accent_hover, accent_dim,
+  text, text_muted, background, surface, border, on_dark_accent, or a deck theme
+  slot theme_dark, theme_light, theme_accent2 to theme_accent6) in one theme (light,
+  dark or any). Each role a renderer needs is given once for light and once for dark,
+  or once for any; two items for the same role and theme are an error.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

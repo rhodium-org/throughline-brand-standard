@@ -1,0 +1,105 @@
+[project]
+name = "Brand standard (throughline source)"
+format_version = 4
+
+# The model a brand is written in: one brand, its colours by role and theme, its
+# typefaces and its assets, each a ratified item, so that whoever renders pages or
+# decks can wear a brand that lives in its owner's own repository. It holds no
+# brand. A brand graph names this repository as its schema source:
+#
+#   [[sources]]
+#   namespace = "brand"
+#   url = "https://github.com/rhodium-org/throughline-brand-standard"
+#   ref = "v1.0.0"
+#   schema = true
+#
+# The complement of throughline-presentation-standard, which leaves look to whoever
+# renders a deck.
+[grounding]
+root_types = ["intent", "non_goal", "brand", "source"]
+delivery_roots = ["intent", "brand"]
+ground_link_types = ["derives_from", "implements", "verifies"]
+ai_origins = ["ai", "hybrid"]
+
+[types.intent]
+normative = false
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+
+[types.non_goal]
+normative = false
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+
+# What a conforming brand graph must do or may hold
+[types.rule]
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+
+# RULE-0001: one brand item, the root its colours, typefaces and assets derive from
+[types.brand]
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# RULE-0006
+attrs.slug = { type = "string", required = true, normative = true }
+# RULE-0007
+attrs.label = { type = "string", required = true, normative = true }
+# RULE-0008
+attrs.mark = { type = "enum", values = ["plain", "logo"], required = true, normative = true }
+
+# RULE-0002: one colour, for one role in one theme
+[types.colour]
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# RULE-0009
+attrs.role = { type = "enum", values = ["accent", "accent_hover", "accent_dim", "text", "text_muted", "background", "surface", "border", "on_dark_accent", "theme_dark", "theme_light", "theme_accent2", "theme_accent3", "theme_accent4", "theme_accent5", "theme_accent6"], required = true, normative = true }
+# RULE-0010
+attrs.theme = { type = "enum", values = ["light", "dark", "any"], required = true, normative = true }
+# RULE-0011, RULE-0012
+attrs.hex = { type = "string", required = true, normative = true }
+
+# RULE-0003: a typeface for headings or body
+[types.typeface]
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# RULE-0013
+attrs.use = { type = "enum", values = ["head", "body"], required = true, normative = true }
+# RULE-0014
+attrs.family = { type = "string", required = true, normative = true }
+# RULE-0015
+attrs.licence = { type = "enum", values = ["ofl", "apache", "system", "licensed"], required = true, normative = true }
+
+# RULE-0004: a logo or a cover, a file in the brand's repository
+[types.asset]
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# RULE-0016
+attrs.kind = { type = "enum", values = ["logo_on_light", "logo_on_dark", "cover"], required = true, normative = true }
+# RULE-0017
+attrs.path = { type = "string", required = true, normative = true }
+# RULE-0018
+attrs.width = { type = "string", normative = true }
+attrs.height = { type = "string", normative = true }
+# RULE-0019
+attrs.permission = { type = "text", required = true, normative = true }
+
+# RULE-0005: where a value came from
+[types.source]
+attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+attrs.url = { type = "string", required = true, normative = true }
+attrs.publisher = { type = "string", required = true, normative = true }
+attrs.checked = { type = "date", required = true }
+
+[links]
+types = ["derives_from", "implements", "verifies", "relates"]
+
+[status]
+values = ["proposed", "draft", "ratified", "suspect", "rejected", "deleted"]
+
+[status.roles]
+initial = "draft"
+proposed = "proposed"
+ratified = "ratified"
+invalidated = "rejected"
+suspect = "suspect"
+tombstone = "deleted"
+
+[transitions]
+proposed = ["draft", "ratified", "suspect", "rejected", "deleted"]
+draft    = ["proposed", "ratified", "suspect", "rejected", "deleted"]
+ratified = ["suspect", "rejected", "deleted"]
+suspect  = ["ratified", "rejected", "deleted"]
+rejected = ["draft", "deleted"]

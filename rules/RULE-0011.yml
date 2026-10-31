@@ -1,0 +1,12 @@
+uid: RULE-0011
+type: rule
+status: proposed
+title: A colour is a six-digit hex value
+text: 'Hex is a hash and six hexadecimal digits, such as #3d5a80. A renderer refuses
+  any other form and names the item.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

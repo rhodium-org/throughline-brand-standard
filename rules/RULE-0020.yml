@@ -1,0 +1,13 @@
+uid: RULE-0020
+type: rule
+status: proposed
+title: Only signed items count
+text: A renderer wears a brand only from items that are ratified and unchanged since;
+  while any item the brand needs is not, it wears its default and says which items
+  wait.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

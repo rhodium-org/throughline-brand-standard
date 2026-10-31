@@ -1,0 +1,12 @@
+uid: RULE-0008
+type: rule
+status: proposed
+title: A plain brand draws no mark
+text: 'A brand whose mark is plain carries no logo: a renderer shows the application''s
+  own name in its header and draws no logo on a deck.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

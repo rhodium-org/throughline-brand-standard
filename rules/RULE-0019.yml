@@ -1,0 +1,13 @@
+uid: RULE-0019
+type: rule
+status: proposed
+title: An asset states the permission it is used under
+text: 'Permission says why the file may be used: the owner''s own work, a licence,
+  or written permission and from whom. A renderer shows it to whoever asks where
+  a mark came from.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

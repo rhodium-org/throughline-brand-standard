@@ -1,0 +1,11 @@
+uid: NG-0001
+type: non_goal
+status: proposed
+title: A brand graph holds no content, and no code a renderer runs
+text: 'A brand graph holds values and files, never content (that is the presentation
+  standard''s) and never stylesheet, script or markup a renderer would include as
+  given: a renderer makes its own styles from the values, so a brand cannot change
+  what a page does.'
+normative: false
+attrs:
+  origin: ai

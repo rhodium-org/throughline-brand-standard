@@ -1,0 +1,14 @@
+uid: RULE-0003
+type: rule
+status: proposed
+title: A typeface is a family for headings or body, with its licence
+text: A typeface item names a family for headings or for body and its licence (ofl,
+  apache, system or licensed). A renderer uses a family only where it holds that
+  family; otherwise it says so and falls back to its own sans-serif, never fetching
+  a font from elsewhere.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

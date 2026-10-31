@@ -1,0 +1,12 @@
+uid: RULE-0014
+type: rule
+status: proposed
+title: A typeface's family is the name renderers install it by
+text: Family is the font's family name as installed (for example Inter or Arial),
+  not a file or an address.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

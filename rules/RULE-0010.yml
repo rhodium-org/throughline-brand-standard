@@ -1,0 +1,12 @@
+uid: RULE-0010
+type: rule
+status: proposed
+title: A colour's theme is light, dark or any
+text: A colour for any theme stands for both unless the same role is also given for
+  light or dark, which then wins for that theme.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

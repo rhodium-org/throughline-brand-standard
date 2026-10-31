@@ -1,0 +1,12 @@
+uid: RULE-0006
+type: rule
+status: proposed
+title: A brand's slug names it to renderers
+text: The brand's slug is lower-case letters, digits and hyphens, up to 63 characters;
+  a renderer may prefix it but never reuse one brand's slug for another.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

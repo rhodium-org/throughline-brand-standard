@@ -1,0 +1,14 @@
+uid: RULE-0004
+type: rule
+status: proposed
+title: An asset is a file in the brand's repository, with permission to use it
+text: An asset item names a logo for light grounds, a logo for dark grounds or a
+  cover, by its path in the brand's repository, with its size where it is a logo
+  and a statement of the permission under which it may be used. A plain brand has
+  no logo assets; a brand without a cover gets the renderer's plain field.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

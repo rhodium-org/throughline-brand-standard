@@ -1,0 +1,12 @@
+uid: RULE-0007
+type: rule
+status: proposed
+title: A brand's label is how people see it named
+text: The label is the brand's name as people read it, set in the header of a page
+  by a renderer that names its brand.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

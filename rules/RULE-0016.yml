@@ -1,0 +1,11 @@
+uid: RULE-0016
+type: rule
+status: proposed
+title: An asset's kind says where it goes
+text: Kind is logo_on_light, logo_on_dark or cover.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

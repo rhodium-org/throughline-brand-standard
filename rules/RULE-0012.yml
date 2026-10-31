@@ -1,0 +1,13 @@
+uid: RULE-0012
+type: rule
+status: proposed
+title: 'A brand reads: text and accent meet 4.5 to 1 on their background'
+text: In each theme, text, muted text and accent each measure at least 4.5:1 against
+  that theme's background (WCAG 2.2 1.4.3). A renderer refuses a brand that does
+  not, naming the pair and its measure, and wears its default instead.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai

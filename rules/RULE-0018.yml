@@ -1,0 +1,12 @@
+uid: RULE-0018
+type: rule
+status: proposed
+title: A logo gives its size
+text: A logo asset gives its width and height in inches as drawn on a 13.333 by 7.5
+  inch slide; a renderer keeps its proportions in a page header.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+attrs:
+  origin: ai
