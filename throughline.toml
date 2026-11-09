@@ -87,10 +87,13 @@ attrs.checked = { type = "date", required = true }
 types = ["derives_from", "implements", "verifies", "relates"]
 
 [status]
-values = ["proposed", "draft", "ratified", "suspect", "rejected", "deleted"]
+# Retired by `tl migrate` (SR-0313): draft stood between proposal and
+# signature. Every item is born proposed and counts only once a person signs it
+# (UR-0046).
+values = ["proposed", "ratified", "suspect", "rejected", "deleted"]
 
 [status.roles]
-initial = "draft"
+initial = "proposed"
 proposed = "proposed"
 ratified = "ratified"
 invalidated = "rejected"
@@ -98,8 +101,7 @@ suspect = "suspect"
 tombstone = "deleted"
 
 [transitions]
-proposed = ["draft", "ratified", "suspect", "rejected", "deleted"]
-draft    = ["proposed", "ratified", "suspect", "rejected", "deleted"]
+proposed = ["ratified", "suspect", "rejected", "deleted"]
 ratified = ["suspect", "rejected", "deleted"]
 suspect  = ["ratified", "rejected", "deleted"]
-rejected = ["draft", "deleted"]
+rejected = ["proposed", "deleted"]
